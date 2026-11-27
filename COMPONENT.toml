@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-libadwaita"
+version = "0.1.0"
+category = "gui-platform"
+description = "SigmaOS libadwaita — GNOME modern UI library integration"
