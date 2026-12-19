@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libadwaita-maintenance
-description: Maintain SigmaOS-libadwaita (system): SigmaOS libadwaita — GNOME modern UI library integration
+description: "Maintain SigmaOS-libadwaita (system): SigmaOS libadwaita — GNOME modern UI library integration"
 ---
 
 # SigmaOS-libadwaita Maintenance & Parity Skill
