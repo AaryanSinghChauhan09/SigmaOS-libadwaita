@@ -9,3 +9,6 @@ status = "consolidated"
 into = "SigmaOS-gtk4"
 date = "2026-12-07"
 note = "Generated scaffold stub; working implementation already exists in SigmaOS-gtk4."
+
+[maturity]
+status = "implemented"
