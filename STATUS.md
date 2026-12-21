@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS libadwaita — GNOME modern UI library integration
+- **Description:** libadwaita GNOME modern UI library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-libadwaita` · Version `0.1.0` · Kind `-libadwaita` · Category `gui-platform`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

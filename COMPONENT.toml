@@ -2,7 +2,7 @@
 name = "SigmaOS-libadwaita"
 version = "0.1.0"
 category = "gui-platform"
-description = "SigmaOS libadwaita — GNOME modern UI library integration"
+description = "libadwaita GNOME modern UI library"
 
 [consolidation]
 status = "consolidated"
