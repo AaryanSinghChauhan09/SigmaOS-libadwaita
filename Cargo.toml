@@ -3,7 +3,7 @@ name = "sigmaos_libadwaita"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS libadwaita — GNOME modern UI library integration"
+description = "libadwaita GNOME modern UI library"
 
 [[bin]]
 name = "libadwaita"
