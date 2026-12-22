@@ -1,6 +1,6 @@
 # SigmaOS-libadwaita
 
-- **Description:** SigmaOS libadwaita — GNOME modern UI library integration
+- **Description:** libadwaita GNOME modern UI library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** none detected
