@@ -1,6 +1,7 @@
 ## SigmaOS-libadwaita
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-libadwaita — Development Plan
 - [libadwaita_Wiki](libadwaita_Wiki.md) — SigmaOS-libadwaita Component Wiki
 
 ## Fleet
